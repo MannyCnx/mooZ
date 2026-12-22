@@ -22,17 +22,18 @@ export default function RootLayout({
   return (
     <html lang="en">
       <ClerkProvider
+        afterSignOutUrl="/sign-in"
         appearance={{
-          layout: {
+          options: {
             logoImageUrl: "/icons/logo.svg",
             socialButtonsVariant: "iconButton",
           },
           variables: {
-            colorText: "#FFF",
+            colorForeground: "#FFF",
             colorPrimary: "#0E78F9",
             colorBackground: "#1C1F2E",
-            colorInputBackground: "#252A41",
-            colorInputText: "#FFF",
+            colorInput: "#252A41",
+            colorInputForeground: "#FFF",
           },
         }}
       >
